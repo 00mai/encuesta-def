@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Redireccionando...</title>
+  <script>
+    const encuestas = [
+      "https://forms.gle/fBN2kAKUmybZ6yiB9",
+      "https://forms.gle/aq5n6WgqzoyLm2WLA"
+    ];
+
+    const aleatorio = Math.floor(Math.random() * encuestas.length);
+
+    window.location.href = encuestas[aleatorio];
+  </script>
+</head>
+<body>
+  <p>Redireccionando a una encuesta aleatoria...</p>
+</body>
+</html>
